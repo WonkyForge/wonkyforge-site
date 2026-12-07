@@ -41,6 +41,7 @@ Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77Wx
   daily-demo.wonkyforge.com, the real app daily.wonkyforge.com. wonkyforge.com's
   DNS moved from GoDaddy to Cloudflare (free plan; nameservers jack and mona) so
   Cloudflare apps can use it. GitHub records there are "DNS only" (gray cloud).
+  Done the same day: the Daily button links to daily-demo.wonkyforge.com.
 - 2026-12-07: Contact form script lives in Mark's personal Gmail ("WonkyForge
   contact form" in his Apps Script projects), so notes come from and go to that
   Gmail. The code sends to the script owner's own address, so no email is
@@ -82,8 +83,7 @@ its title to "Come back! The W misses you". 23. Orange text highlight.
   wonkyforge.github.io, directormode CNAME to markmichal.github.io, all "DNS only".
 
 ## Not done yet
-- Move Daily to daily.wonkyforge.com and daily-demo.wonkyforge.com, then point
-  the Daily button at https://daily-demo.wonkyforge.com.
+- Nothing big. See ideas below.
 
 ## Ideas for later
 - Screenshots of each tool on its card.
