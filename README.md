@@ -25,7 +25,7 @@ they work, a bit of personal flair at the end, and a contact form that emails hi
 ## Brand (picked 2026-12-06)
 Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77WxZxfnjPfxojd)
 - Logo: B, the "bent W". A W made from one bent rod; the last leg shoots up too
-  high and glows ember orange.
+  high and glows ember orange. No sparks.
 - Colors, "Ember": paper #F7F4EF, ink #1F1D1B, main #C2410C (buttons and links),
   spark #E8592B (decoration only, too light for text), wins #FBEBC0, lines #E2DBD0.
 - Fonts: Bricolage Grotesque (headlines, 800) + Inter (everything else).
@@ -37,6 +37,10 @@ Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77Wx
 - 2026-12-06: Own look, not Cru Cornerstone, because WonkyForge is personal.
 - 2026-12-06: First two tools: Director Mode (links to its site) and Daily
   (links to the public demo, since the real app needs a sign-in).
+- 2026-12-06: Sparks removed from the logo (Mark found them confusing). The
+  glowing orange leg alone says "forge".
+- 2026-12-06: Tool cards show each app's real logo (director-mode-logo.svg,
+  daily-logo.svg, copied from those projects). If an app's logo changes, copy it again.
 
 ## Not done yet
 - Mark's Gmail address for the form, then deploy the Apps Script.
