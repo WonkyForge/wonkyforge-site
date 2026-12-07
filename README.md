@@ -41,8 +41,8 @@ Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77Wx
   glowing orange leg alone says "forge".
 - 2026-12-06: Tool cards show each app's real logo (director-mode-logo.svg,
   daily-logo.svg, copied from those projects). If an app's logo changes, copy it again.
-- 2026-12-06: Each tool card opens with "The snag:", one or two sentences on
-  the problem in Mark's life that started it, then what the tool does.
+- 2026-12-06: Each tool's paragraph opens with a sentence or two on the problem
+  in Mark's life that started it (no separate box or label), then what it does.
 
 ## Not done yet
 - Mark's Gmail address for the form, then deploy the Apps Script.
