@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>WonkyForge: Small tools for real problems</title>
+<meta name="description" content="Small tools for real problems, made with AI. Each one started as a snag in Mark's own life, fixed with Claude. Free to try.">
+<meta property="og:title" content="WonkyForge: Small tools for real problems">
+<meta property="og:description" content="Small tools for real problems, made with AI. Free to try.">
+<meta name="theme-color" content="#F7F4EF">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600..800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+
+<nav class="wrap nav">
+  <a class="logo" href="#top"><img src="mark.svg" alt="" width="36" height="36">WonkyForge</a>
+  <div class="links">
+    <a href="#tools">Tools</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <header id="top" class="wrap hero">
+    <div class="hero-text">
+      <p class="kicker">Tools made with AI</p>
+      <h1>Small tools for <span class="hot">real problems.</span></h1>
+      <p class="lead">Each one started as a snag in my own life. I fixed it with Claude, and now you can use it too. Free to try.</p>
+      <div class="buttons">
+        <a class="btn" href="#tools">See the tools</a>
+        <a class="btn ghost" href="#contact">Say hi</a>
+      </div>
+    </div>
+    <div class="hero-mark" aria-hidden="true">
+      <svg viewBox="0 0 64 64"><polyline points="7,18 18,50 31,24 44,50" fill="none" stroke="#1F1D1B" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><line class="glow" x1="44" y1="50" x2="57" y2="7" stroke="#E8592B" stroke-width="7" stroke-linecap="round"/><path class="sparks" d="M58 3 L60 0 M61 8 L64 6" stroke="#E8592B" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </div>
+  </header>
+
+  <section id="tools" class="band">
+    <div class="wrap">
+      <h2>The tools</h2>
+      <p class="sub">What I've been working on. More coming as I find new problems to fix.</p>
+      <div class="cards">
+
+        <article class="card">
+          <div class="card-head">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="9" width="18" height="12" rx="2"/><path d="M3 9 L19 4.5 L20 8"/><path d="M8 7.8 L6.5 4.8 M13 6.4 L11.5 3.4"/></svg></div>
+            <div>
+              <h3>Director Mode</h3>
+              <p class="what">Free video editor for Mac</p>
+            </div>
+          </div>
+          <p>You direct. AI edits. Bring your photos and clips, say what you want, and Claude makes the edit. You watch, coach, and fine-tune the last little bit.</p>
+          <ol class="steps">
+            <li>Drop the setup file into Claude.</li>
+            <li>Add your photos and videos.</li>
+            <li>Tell it what you want. Claude does the rest.</li>
+          </ol>
+          <a class="btn" href="https://directormode.wonkyforge.com">Open Director Mode</a>
+        </article>
+
+        <article class="card">
+          <div class="card-head">
+            <div class="icon"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M8 12.5 L11 15.5 L16.5 9"/></svg></div>
+            <div>
+              <h3>Daily</h3>
+              <p class="what">Workout and food app for your phone</p>
+            </div>
+          </div>
+          <p>A little better every day. It shows today's workout, keeps track of your sets, and counts food by barcode, photo, or just saying what you ate.</p>
+          <ol class="steps">
+            <li>Open it and add it to your Home Screen.</li>
+            <li>Follow today's workout and log each set.</li>
+            <li>Log meals in a tap and watch your streak grow.</li>
+          </ol>
+          <a class="btn" href="https://workout-demo.mark-michal.workers.dev">Try the demo</a>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="narrow about">
+    <h2>Hi, I'm Mark.</h2>
+    <p>I'm learning to build things with Claude. I started by using it to fix little problems in my own life, and some of those fixes turned out pretty useful. As I make new ones, I'll share them here.</p>
+    <p class="muted">Got a question, an idea, or a bug to report? I'd love to hear from you.</p>
+  </section>
+
+  <section id="contact" class="narrow">
+    <!-- Put the Apps Script web app address in data-endpoint (see contact-form/README.md). -->
+    <form class="form" id="contact-form" data-endpoint="">
+      <h2>Send me a note</h2>
+      <div class="row">
+        <label>Your name <input name="name" type="text" autocomplete="name" placeholder="Jane Smith" required maxlength="100"></label>
+        <label>Your email <input name="email" type="email" autocomplete="email" placeholder="you@example.com" required maxlength="200"></label>
+      </div>
+      <label>Message <textarea name="message" rows="5" placeholder="What's on your mind?" required maxlength="5000"></textarea></label>
+      <label class="trap" aria-hidden="true">Leave this empty <input name="website" type="text" tabindex="-1" autocomplete="off"></label>
+      <button class="btn" type="submit">Send</button>
+      <p class="status" role="status" aria-live="polite"></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <span>WonkyForge, 2026. Made with Claude.</span>
+    <span>Slightly wonky. Seriously useful.</span>
+  </div>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>

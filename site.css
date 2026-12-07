@@ -1,0 +1,115 @@
+/* WonkyForge brand (picked by Mark 2026-12-06): bent W logo, Ember colors,
+   Bricolage Grotesque headlines + Inter text. */
+:root {
+  --paper: #F7F4EF;
+  --card: #FFFFFF;
+  --ink: #1F1D1B;
+  --muted: #57524B;
+  --main: #C2410C;      /* buttons and links: passes contrast with white text */
+  --main-dark: #9A3412;
+  --spark: #E8592B;    /* decoration only, never for text */
+  --win: #FBEBC0;      /* little wins, like "sent!" */
+  --line: #E2DBD0;
+  --head: 'Bricolage Grotesque', system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font: 17px/1.55 Inter, system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--main); }
+h1, h2, h3 { font-family: var(--head); letter-spacing: -0.02em; margin: 0; }
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+.narrow { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+
+/* Nav */
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; padding-top: 20px; padding-bottom: 20px; }
+.logo { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-family: var(--head); font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.links { display: flex; gap: 24px; }
+.links a { color: var(--ink); text-decoration: none; font-size: 15px; font-weight: 500; padding: 10px 0; }
+.links a:hover { color: var(--main); }
+
+/* Buttons */
+.btn {
+  display: inline-block; background: var(--main); color: #fff; text-decoration: none;
+  font: 600 16px/1 Inter, sans-serif; padding: 15px 22px; border-radius: 12px; border: 0; cursor: pointer;
+  transition: background .15s, transform .15s;
+}
+.btn:hover { background: var(--main-dark); transform: translateY(-1px); }
+.btn.ghost { background: transparent; color: var(--ink); border: 1.5px solid var(--line); padding: 13.5px 22px; }
+.btn.ghost:hover { border-color: var(--ink); }
+.btn:focus-visible, a:focus-visible, input:focus-visible, textarea:focus-visible { outline: 3px solid var(--spark); outline-offset: 2px; }
+
+/* Hero */
+.hero { display: flex; flex-wrap: wrap; align-items: center; gap: 40px; padding-top: 64px; padding-bottom: 88px; }
+.hero-text { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.kicker { margin: 0; font-size: 14px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--main); }
+h1 { font-size: clamp(44px, 7vw, 78px); font-weight: 800; letter-spacing: -0.03em; line-height: 1.02; }
+.hot { color: var(--main); }
+.lead { margin: 0; font-size: 20px; color: var(--muted); max-width: 560px; }
+.buttons { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 6px; }
+.hero-mark { flex: 1 1 220px; display: flex; justify-content: center; }
+.hero-mark svg { width: min(280px, 60vw); height: auto; transform: rotate(-4deg); transition: transform .4s ease; }
+.hero-mark:hover svg { transform: rotate(3deg); }
+.sparks { animation: flicker 2.4s ease-in-out infinite; }
+@keyframes flicker { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+
+/* Tools */
+.band { background: var(--card); border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 80px 0; }
+h2 { font-size: 40px; font-weight: 800; }
+.sub { margin: 8px 0 36px; font-size: 18px; color: var(--muted); }
+.cards { display: flex; flex-wrap: wrap; gap: 24px; }
+.card { flex: 1 1 380px; min-width: 0; background: var(--paper); border: 1px solid var(--line); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 18px; }
+.card p { margin: 0; }
+.card .btn { align-self: flex-start; margin-top: auto; }
+.card-head { display: flex; align-items: center; gap: 14px; }
+.icon { width: 52px; height: 52px; flex: none; border-radius: 14px; background: var(--ink); display: grid; place-items: center; }
+.icon svg { width: 28px; height: 28px; fill: none; stroke: var(--paper); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+h3 { font-size: 26px; font-weight: 800; }
+.what { font-size: 14px; color: var(--muted); }
+.steps { margin: 0; padding-left: 22px; font-size: 15px; color: var(--muted); display: flex; flex-direction: column; gap: 6px; }
+.steps li::marker { color: var(--ink); font-weight: 700; }
+
+/* About */
+.about { padding-top: 88px; padding-bottom: 40px; display: flex; flex-direction: column; gap: 16px; }
+.about h2 { font-size: 34px; }
+.about p { margin: 0; font-size: 19px; line-height: 1.6; }
+.muted { color: var(--muted); }
+
+/* Contact */
+#contact { padding-bottom: 96px; padding-top: 24px; }
+.form { background: var(--card); border: 1px solid var(--line); border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px; }
+.form h2 { font-size: 28px; }
+.row { display: flex; flex-wrap: wrap; gap: 16px; }
+.row label { flex: 1 1 240px; }
+label { display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600; }
+input, textarea { font: 400 16px/1.4 Inter, sans-serif; color: var(--ink); background: var(--paper); border: 1.5px solid var(--line); border-radius: 10px; padding: 13px 14px; }
+textarea { resize: vertical; }
+.form .btn { align-self: flex-start; }
+.btn[disabled] { opacity: .6; cursor: wait; }
+.trap { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+.status { margin: 0; font-size: 16px; }
+.status:empty { display: none; }
+.status.ok { padding: 16px 18px; border-radius: 12px; background: var(--win); }
+.status.err { color: #B42318; }
+
+/* Footer */
+.foot { border-top: 1px solid var(--line); }
+.foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding-top: 28px; padding-bottom: 28px; font-size: 14px; color: var(--muted); }
+
+@media (max-width: 640px) {
+  .hero { padding-top: 32px; padding-bottom: 56px; }
+  .hero-mark { display: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .sparks { animation: none; }
+  .hero-mark svg, .btn { transition: none; }
+}

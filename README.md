@@ -1,0 +1,51 @@
+# WonkyForge splash page
+
+The front page for [wonkyforge.com](https://wonkyforge.com), Mark's home for the
+non-Cru tools he builds with AI. Each tool lives on its own subdomain (like
+[directormode.wonkyforge.com](https://directormode.wonkyforge.com)); this page
+lists them, has a short personal note, and a contact form.
+
+## Why (Mark's words, 2026-12-06)
+"WonkyForge is AI created tools that solve real problems." A little like the
+Projects Hub, but public: a tagline, the tools with a short description and how
+they work, a bit of personal flair at the end, and a contact form that emails him.
+
+## How it works
+- Plain HTML and CSS, no build step: `index.html`, `site.css`, `contact.js`.
+- Fonts come from Google Fonts. Tab icons: `favicon.svg`, `favicon-32.png`,
+  `apple-touch-icon.png`. Logo mark alone: `mark.svg`.
+- Contact form: posts to a Google Apps Script web app (`contact-form/Code.gs`)
+  that emails Mark. The email address lives only in the script's Script
+  Properties (`TO_EMAIL`), never in this repo, since the code is public.
+  The script's web address goes in `data-endpoint` on the form in `index.html`.
+  Until then the form says it isn't hooked up yet.
+- Preview on this Mac: the "wonkyforge-site" server in ~/.claude/launch.json
+  (port 4852).
+
+## Brand (picked 2026-12-06)
+Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77WxZxfnjPfxojd)
+- Logo: B, the "bent W". A W made from one bent rod; the last leg shoots up too
+  high and glows ember orange.
+- Colors, "Ember": paper #F7F4EF, ink #1F1D1B, main #C2410C (buttons and links),
+  spark #E8592B (decoration only, too light for text), wins #FBEBC0, lines #E2DBD0.
+- Fonts: Bricolage Grotesque (headlines, 800) + Inter (everything else).
+- Headline: "Small tools for real problems." Footer line: "Slightly wonky.
+  Seriously useful."
+
+## Decisions
+- 2026-12-06: Mark picked logo B, Ember colors, Bricolage + Inter.
+- 2026-12-06: Own look, not Cru Cornerstone, because WonkyForge is personal.
+- 2026-12-06: First two tools: Director Mode (links to its site) and Daily
+  (links to the public demo, since the real app needs a sign-in).
+
+## Not done yet
+- Mark's Gmail address for the form, then deploy the Apps Script.
+- Put it online: GitHub repo under the WonkyForge org, GoDaddy DNS for the bare
+  wonkyforge.com (4 A records to GitHub Pages) + www, then turn on Pages.
+
+## Ideas for later
+- Screenshots of each tool on its card.
+- Use the bent W on each tool's own site as a small "a WonkyForge tool" badge.
+
+## History
+- 2026-12-06: Options board made, picks chosen, first version of the page built.
