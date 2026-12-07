@@ -44,6 +44,25 @@ Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77Wx
 - 2026-12-06: Each tool's paragraph opens with a sentence or two on the problem
   in Mark's life that started it (no separate box or label), then what it does.
 
+## Wonky surprises (Mark, 2026-12-06)
+Mark loved the W tilting on hover and asked for ~20 more surprises: peculiar
+but never disorienting, and everything still works. Code: `wonky.js` plus the
+"Wonky surprises" block at the end of `site.css`. All motion turns off for
+people whose device asks for less motion. The list:
+1. Hero W bonks when clicked. 2. Five quick clicks knock it over; it says
+"I'm okay!" and pops back with confetti. 3. Nav logo leans. 4. Nav links do a
+letter wave. 5. Headline words tilt one at a time. 6. The period in
+"problems." falls off when clicked. 7. Kicker stretches out. 8. Buttons tilt
+crooked, squish when pressed. 9. "Say hi" flips to "Hi!". 10. Tool cards lean
+toward the cursor. 11. App logos hop on hover. 12. App logos spin on click.
+13. Step numbers flip. 14. "The tools" letter wave. 15. "Hi," waves like a
+hand. 16. Headings settle into place on scroll. 17. Form labels perk up when
+typing. 18. Confetti of little rods when a note is sent. 19. Footer "Slightly
+wonky." goes wonky while "Seriously useful." goes bold. 20. "2026" becomes
+"2026-ish". 21. Clicking empty space throws sparks. 22. Leaving the tab changes
+its title to "Come back! The W misses you". 23. Orange text highlight.
+24. A hello in the browser's developer console.
+
 ## Where it lives (2026-12-06)
 - Live at [wonkyforge.com](https://wonkyforge.com) (www forwards there).
 - Code: [WonkyForge/wonkyforge-site](https://github.com/WonkyForge/wonkyforge-site)

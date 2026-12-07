@@ -27,6 +27,7 @@
       .then(function () {
         form.reset();
         say("Thanks! Your note is on its way to Mark.", 'ok');
+        if (window.wonkyConfetti) window.wonkyConfetti(button);
       })
       .catch(function () {
         say("Hmm, that didn't send. Please try again in a minute.", 'err');
