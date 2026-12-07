@@ -44,10 +44,17 @@ Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77Wx
 - 2026-12-06: Each tool's paragraph opens with a sentence or two on the problem
   in Mark's life that started it (no separate box or label), then what it does.
 
+## Where it lives (2026-12-06)
+- Live at [wonkyforge.com](https://wonkyforge.com) (www forwards there).
+- Code: [WonkyForge/wonkyforge-site](https://github.com/WonkyForge/wonkyforge-site)
+  (public). GitHub Pages serves the main branch, so a push updates the live site.
+- GoDaddy DNS (zone on ns65/ns66): four A records for @ (185.199.108.153,
+  .109, .110, .111) and www CNAME to wonkyforge.github.io. Saving these didn't
+  ask for a 2FA code.
+
 ## Not done yet
-- Mark's Gmail address for the form, then deploy the Apps Script.
-- Put it online: GitHub repo under the WonkyForge org, GoDaddy DNS for the bare
-  wonkyforge.com (4 A records to GitHub Pages) + www, then turn on Pages.
+- Mark's Gmail address for the form, then deploy the Apps Script and put its
+  address in `data-endpoint`.
 
 ## Ideas for later
 - Screenshots of each tool on its card.
