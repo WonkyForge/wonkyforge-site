@@ -9,6 +9,7 @@ Read README.md first. It holds the brand, decisions and what's left.
 - Brand colors: never use the spark orange (#E8592B) for text; it fails contrast.
   Use #C2410C for text, links and buttons.
 - Each new tool gets one card in the "The tools" section: name, a short "what
-  it is" line, 2 or 3 plain sentences, 3 short "how it works" steps, one button.
+  it is" line, a one or two sentence "The snag:" box (the problem in Mark's
+  life that started it), 2 or 3 plain sentences, 3 short "how it works" steps, one button.
   No "what I learned" notes here (Mark, 2026-12-06).
 - Every site needs its tab icons (favicon.svg, favicon-32.png, apple-touch-icon.png).
