@@ -21,3 +21,6 @@ build/
 downloads/
 chats/
 .DS_Store
+
+# Apps Script link (2026-12-07): holds the script ID, keep it local
+.clasp.json

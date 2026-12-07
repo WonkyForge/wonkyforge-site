@@ -1,7 +1,8 @@
 // WonkyForge contact form: Google Apps Script web app.
 // The website posts the form here, and this emails Mark.
-// The email address is NOT in this file (the code is public). It lives in
-// Project Settings > Script Properties as TO_EMAIL.
+// The email address is NOT in this file (the code is public). Notes go to
+// the Google account that owns the script, or to TO_EMAIL in Project
+// Settings > Script Properties if that is set.
 
 function doPost(e) {
   var p = (e && e.parameter) || {};
@@ -22,7 +23,8 @@ function doPost(e) {
   if (count >= 20) return reply_('busy');
   cache.put('count', String(count + 1), 3600);
 
-  var to = PropertiesService.getScriptProperties().getProperty('TO_EMAIL');
+  var to = PropertiesService.getScriptProperties().getProperty('TO_EMAIL') ||
+    Session.getEffectiveUser().getEmail();
   MailApp.sendEmail({
     to: to,
     replyTo: email,

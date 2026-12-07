@@ -37,6 +37,16 @@ Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77Wx
 - 2026-12-06: Own look, not Cru Cornerstone, because WonkyForge is personal.
 - 2026-12-06: First two tools: Director Mode (links to its site) and Daily
   (links to the public demo, since the real app needs a sign-in).
+- 2026-12-07: Personal (non-Cru) apps move onto wonkyforge.com. Daily's demo is
+  daily-demo.wonkyforge.com, the real app daily.wonkyforge.com. wonkyforge.com's
+  DNS moved from GoDaddy to Cloudflare (free plan; nameservers jack and mona) so
+  Cloudflare apps can use it. GitHub records there are "DNS only" (gray cloud).
+- 2026-12-07: Contact form script lives in Mark's personal Gmail ("WonkyForge
+  contact form" in his Apps Script projects), so notes come from and go to that
+  Gmail. The code sends to the script owner's own address, so no email is
+  written in this public repo. Update it with `clasp -u personal push` then
+  `clasp -u personal update-deployment <id>` (the id is in index.html's
+  data-endpoint); a new deployment would change the address.
 - 2026-12-06: Sparks removed from the logo (Mark found them confusing). The
   glowing orange leg alone says "forge".
 - 2026-12-06: Tool cards show each app's real logo (director-mode-logo.svg,
@@ -67,13 +77,13 @@ its title to "Come back! The W misses you". 23. Orange text highlight.
 - Live at [wonkyforge.com](https://wonkyforge.com) (www forwards there).
 - Code: [WonkyForge/wonkyforge-site](https://github.com/WonkyForge/wonkyforge-site)
   (public). GitHub Pages serves the main branch, so a push updates the live site.
-- GoDaddy DNS (zone on ns65/ns66): four A records for @ (185.199.108.153,
-  .109, .110, .111) and www CNAME to wonkyforge.github.io. Saving these didn't
-  ask for a 2FA code.
+- DNS lives in Cloudflare since 2026-12-07 (domain still registered at GoDaddy):
+  four A records for @ (185.199.108.153, .109, .110, .111), www CNAME to
+  wonkyforge.github.io, directormode CNAME to markmichal.github.io, all "DNS only".
 
 ## Not done yet
-- Mark's Gmail address for the form, then deploy the Apps Script and put its
-  address in `data-endpoint`.
+- Move Daily to daily.wonkyforge.com and daily-demo.wonkyforge.com, then point
+  the Daily button at https://daily-demo.wonkyforge.com.
 
 ## Ideas for later
 - Screenshots of each tool on its card.
