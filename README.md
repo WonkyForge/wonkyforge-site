@@ -55,6 +55,8 @@ Options board: [WonkyForge brand options](https://claude.ai/artifact/B5VZKwM77Wx
 - 2026-12-06: Each tool's paragraph opens with a sentence or two on the problem
   in Mark's life that started it (no separate box or label), then what it does.
 
+- 2026-12-14: Art Director added: a card here and its own page at wonkyforge.com/art-director/ (art-director/ folder: page, Get it page, setup file "Set up Art Director.md", screenshots of its Simple view). Its page uses The Studio look shared with Director's site (white, Inter, Sunny Studio colors, coral accent for Art Director). The Director card now says Director with its new clapper icon (director-logo.png).
+
 ## Wonky surprises (Mark, 2026-12-06)
 Mark loved the W tilting on hover and asked for ~20 more surprises: peculiar
 but never disorienting, and everything still works. Code: `wonky.js` plus the
