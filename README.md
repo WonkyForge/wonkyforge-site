@@ -93,3 +93,4 @@ its title to "Come back! The W misses you". 23. Orange text highlight.
 
 ## History
 - 2026-12-06: Options board made, picks chosen, first version of the page built.
+- 2026-12-14: Art Director's page moved to its own address, artdirector.wonkyforge.com (served from the art-director repo's docs/ folder, like Director). wonkyforge.com/art-director/ now forwards there; the setup file stays here too so old links still work. Cloudflare needs a CNAME: artdirector to wonkyforge.github.io, DNS only.
